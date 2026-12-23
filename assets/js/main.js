@@ -168,3 +168,19 @@
     });
   });
 })();
+
+// Google Analytics 4
+(function () {
+  var id = 'G-VGN09YZMFC';
+  if (window.__ga4Loaded) return;
+  window.__ga4Loaded = true;
+  var s = document.createElement('script');
+  s.async = true;
+  s.src = 'https://www.googletagmanager.com/gtag/js?id=' + id;
+  document.head.appendChild(s);
+  window.dataLayer = window.dataLayer || [];
+  function gtag() { window.dataLayer.push(arguments); }
+  window.gtag = window.gtag || gtag;
+  gtag('js', new Date());
+  gtag('config', id);
+})();
